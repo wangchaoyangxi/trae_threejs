@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+#root {
+  height: 100vh;
+}
+
+.App {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 3D仓库容器 */
+.warehouse-container {
+  flex: 1;
+  width: 100%;
+  position: relative;
+}
+
+/* 统计卡片 */
+.stats-card {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.stat-item {
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.stat-item .label {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.stat-item .value {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* 表格页面 */
+.table-container {
+  padding: 16px;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.table-header {
+  background-color: #f5f5f5;
+  border-bottom: 2px solid #e8e8e8;
+  padding: 8px 0;
+  font-weight: bold;
+}
+
+.table-row {
+  padding: 12px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.table-row:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.action-button {
+  margin-right: 8px;
+}
+
+/* 出入库页面 */
+.inout-container {
+  padding: 16px;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .table-container,
+  .inout-container {
+    padding: 8px;
+  }
+  
+  .table-header {
+    font-size: 12px;
+  }
+  
+  .table-row {
+    font-size: 12px;
+  }
+  
+  .action-button {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .table-container,
+  .inout-container {
+    padding: 8px;
+  }
+}
